@@ -1,0 +1,23 @@
+# Configurações com dados reais
+config.json
+
+# Banco de dados de ponto
+*.db
+*.db-journal
+dados/
+
+# Binários de instalação
+requisitos/
+*.exe
+*.msi
+
+# Logs
+*.log
+
+# Backups
+*_Backup/
+
+# Python cache
+__pycache__/
+*.pyc
+.env

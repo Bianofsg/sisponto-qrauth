@@ -1,0 +1,17 @@
+VERSAO PARALELA - SisPonto QRAuth
+
+Esta pasta foi criada como copia da versao funcional SistemaPontoHibridoPS.
+Use esta pasta para testar a arquitetura alternativa com autenticador externo/QR Code.
+Nao alterar a pasta SistemaPontoHibridoPS sem decisao explicita.
+
+Estado atual:
+- Entrada por atalho na area de trabalho.
+- Saida por atalho na area de trabalho.
+- Almoco inicio/fim por atalhos mantidos.
+- Task Scheduler de entrada removido do fluxo.
+- NSSM/logoff removido do fluxo.
+- Wrappers dos atalhos reservam o ponto de integracao para o autenticador QR.
+- AutWebQR referenciado como modulo opcional externo.
+- Config padrao: AutenticadorQR.Ativo = false, portanto os icones funcionam sem autenticacao extra.
+- Quando AutenticadorQR.Ativo = true, o wrapper chama o modulo AutWebQR configurado antes de registrar a acao protegida.
+- O SisPonto nao instala nem remove o modulo AutWebQR; isso fica a cargo do instalador proprio do autenticador.
